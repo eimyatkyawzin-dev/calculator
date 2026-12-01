@@ -13,5 +13,5 @@ function DeleteDisplay() {
 }
 
 function CalculateDisplay() {
-   display.value = "I love You So Much!";s
+   display.value = "Htut Htut A Yuu 🤪";s
 }
